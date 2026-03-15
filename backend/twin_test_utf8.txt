@@ -1,0 +1,20 @@
+﻿Using User: miru@gmail.com
+Status: 200
+{
+  "student_profile": {
+    "strong_topics": [
+      "General Science"
+    ],
+    "weak_topics": [
+      "Needs more data"
+    ],
+    "learning_style": "Visual",
+    "learning_speed": "Medium",
+    "recommended_actions": [
+      "Play more games to build your profile!"
+    ]
+  },
+  "recommendations": [
+    "Play more games to build your profile!"
+  ]
+}

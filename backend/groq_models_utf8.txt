@@ -1,0 +1,21 @@
+﻿Fetching Groq models...
+Status: 200
+- meta-llama/llama-guard-4-12b
+- canopylabs/orpheus-v1-english
+- openai/gpt-oss-safeguard-20b
+- moonshotai/kimi-k2-instruct
+- openai/gpt-oss-120b
+- allam-2-7b
+- llama-3.1-8b-instant
+- whisper-large-v3-turbo
+- qwen/qwen3-32b
+- meta-llama/llama-prompt-guard-2-22m
+- openai/gpt-oss-20b
+- meta-llama/llama-4-scout-17b-16e-instruct
+- llama-3.3-70b-versatile
+- moonshotai/kimi-k2-instruct-0905
+- canopylabs/orpheus-arabic-saudi
+- groq/compound-mini
+- meta-llama/llama-prompt-guard-2-86m
+- whisper-large-v3
+- groq/compound

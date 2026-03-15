@@ -1,0 +1,20 @@
+﻿
+--- Testing Model: meta-llama/llama-4-scout-17b-16e-instruct (JSON: False) ---
+Status: 400
+Error: {"error":{"message":"failed to decode base64 data","type":"invalid_request_error"}}
+
+
+--- Testing Model: openai/gpt-oss-120b (JSON: False) ---
+Status: 400
+Error: {"error":{"message":"messages[0].content must be a string","type":"invalid_request_error","param":"messages[0].content"}}
+
+
+--- Testing Model: openai/gpt-oss-20b (JSON: False) ---
+Status: 400
+Error: {"error":{"message":"messages[0].content must be a string","type":"invalid_request_error","param":"messages[0].content"}}
+
+
+--- Testing Model: moonshotai/kimi-k2-instruct (JSON: False) ---
+Status: 400
+Error: {"error":{"message":"messages[0].content must be a string","type":"invalid_request_error","param":"messages[0].content"}}
+
